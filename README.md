@@ -2,7 +2,7 @@
 
 **Public live data on one globe, linked in one graph.**
 
-![Globe and link graph side by side](assets/split-view.jpg)
+![Nabız: the world's pulse, live](assets/cover.jpg)
 
 Nabız ("pulse" in Turkish) collects public data such as earthquakes, disaster alerts, ship traffic, internet outages and news. It shows them on a 3D globe and connects them as objects, so you can move from an event to a country, a shipping route or a news story.
 
@@ -15,6 +15,8 @@ Nabız ("pulse" in Turkish) collects public data such as earthquakes, disaster a
 - **Link graph.** The screenshot shows 3,308 objects and 5,972 links built from live data.
 - **Summaries with evidence.** Each sentence points to a numbered source. Without an AI provider, a rule-based summary uses the same evidence.
 - **Replay.** Look back over the last 24 hours or 7 days.
+
+![Globe and link graph side by side](assets/split-view.jpg)
 
 ## How it is built
 
